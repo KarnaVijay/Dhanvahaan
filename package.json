@@ -1,0 +1,22 @@
+{
+  "name": "dhanvahan",
+  "version": "1.0.0",
+  "description": "E-finance website for vehicle slot booking - MERN Stack",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run frontend\"",
+    "start": "npm run dev",
+    "server": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "install-backend": "cd backend && npm install",
+    "install-frontend": "cd frontend && npm install",
+    "install-all": "npm install && npm run install-backend && npm run install-frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["finance", "vehicles", "booking", "mern", "react", "node"],
+  "author": "Dhanvahan Team",
+  "license": "MIT"
+}
